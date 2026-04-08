@@ -1,0 +1,24 @@
+{
+  "name": "ducbui",
+  "version": "1.0.0",
+  "description": "Hoc Lap Trinh Node JS",
+  "keywords": [
+    "123"
+  ],
+  "homepage": "https://github.com/Starttocode1910/Fullstack#readme",
+  "bugs": {
+    "url": "https://github.com/Starttocode1910/Fullstack/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Starttocode1910/Fullstack.git"
+  },
+  "license": "ISC",
+  "author": "Duc Bui",
+  "type": "commonjs",
+  "main": "Server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "tart": "node Server.js"
+  }
+}
